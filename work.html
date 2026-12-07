@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#261d20" />
+    <title>Project library | Ali Alaoui</title>
+    <meta
+      name="description"
+      content="Explore selected work from Ali Alaoui’s 300+ projects in software, AI, and infrastructure, backed by 27 certifications."
+    />
+    <link rel="canonical" href="https://alidexter001.github.io/smartkey-portfolio/work.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Project library | Ali Alaoui" />
+    <meta
+      property="og:description"
+      content="Explore selected work from Ali Alaoui’s 300+ projects in software, AI, and infrastructure, backed by 27 certifications."
+    />
+    <meta property="og:url" content="https://alidexter001.github.io/smartkey-portfolio/work.html" />
+    <meta
+      property="og:image"
+      content="https://alidexter001.github.io/smartkey-portfolio/assets/portfolio-preview.jpg?v=b66571838384"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Black-and-white portrait of Ali Alaoui, full-stack software and infrastructure engineer. 300+ projects and 27 certifications." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "url": "https://alidexter001.github.io/smartkey-portfolio/work.html",
+        "name": "Project library | Ali Alaoui",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Ali Alaoui",
+          "jobTitle": "Full-Stack Software & Infrastructure Engineer",
+          "url": "https://alidexter001.github.io/smartkey-portfolio/",
+          "sameAs": ["https://github.com/alidexter001", "https://www.linkedin.com/in/alialaoui001/"]
+        }
+      }
+    </script>
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top">
+    <span id="new-tab-note" hidden>Opens in a new tab.</span>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="shell nav">
+        <a class="wordmark" href="index.html" aria-label="Ali Alaoui, home"
+          ><span class="monogram">aa<span>.</span></span
+          ><span>Ali Alaoui</span></a
+        ><button
+          hidden
+          id="menu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navlinks"
+          aria-label="Open navigation"
+        >
+          <svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M3 7h18M3 16h18" /></svg>
+        </button>
+        <nav id="navlinks" aria-label="Main navigation">
+          <a href="index.html#about">About</a><a href="index.html#skills">Expertise</a
+          ><a href="index.html#experience">Experience</a
+          ><a
+            href="work.html"
+            aria-current="page"
+            target="_blank"
+            rel="noopener"
+            aria-describedby="new-tab-note"
+            >Projects</a
+          >
+        </nav>
+        <a class="nav-contact" href="index.html#contact"
+          >Contact me<svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+            <path d="M6 18 18 6M7 6h11v11" /></svg
+        ></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="work-intro">
+        <div class="shell">
+          <a href="index.html" class="back">← Ali’s profile</a>
+          <h1>Project library<span class="period">.</span></h1>
+          <p>
+            I’ve worked on more than 300 projects. I chose these public examples to show what I built
+            and how it works. Some projects stay private by choice. Others, including government work,
+            stay private at the owners’ request.
+          </p>
+        </div>
+      </section>
+      <section class="paper project-area" id="projects" aria-label="Projects">
+        <div class="shell">
+          <div class="library-tools" hidden>
+            <label class="search"
+              ><svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+                <path d="M20 20l-5-5m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0" /></svg
+              ><span class="sr">Find a project or technology</span
+              ><input id="search" type="search" placeholder="Find a project or technology" /></label
+            ><label class="domain"
+              >Discipline
+              <select id="domain">
+                <option value="">All disciplines</option>
+<option>AI &amp; media</option><option>Business software</option><option>Cybersecurity</option><option>Developer tools</option><option>Infrastructure</option><option>Real-time systems</option>              </select></label
+            ><output id="total" aria-live="polite">19 public projects</output>
+          </div>
+          <div class="project-grid">
+<article class="project" id="optiworld-gestion" data-domain="Business software">
+  <div class="card-top"><span class="label">Business software</span></div>
+  <h2>Optiworld Gestion</h2>
+  <p class="brief">Payments &amp; cash reconciliation.</p>
+  <p class="credit">Full-stack engineer</p>
+  <p class="contribution">A register can balance at closing and still hide a correction. I modeled credits, payments, adjustments, and cash counts separately, so staff can trace a change back to the client account.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>Cloudflare Workers serve the application. D1 stores the ledger and indexes client and credit lookups. Staff sessions use multifactor authentication, and the app generates PDF statements.</p>
+      <p class="tools">Cloudflare Workers · D1 · SQL</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="twin-ai" data-domain="AI &amp; media">
+  <div class="card-top"><span class="label">AI &amp; media</span></div>
+  <h2>TWIN AI Studio</h2>
+  <p class="brief">Multilingual Windows voice and video application.</p>
+  <p class="credit">Founder &amp; lead engineer</p>
+  <p class="contribution">I founded TWIN AI Studio and built the Windows app end to end. A person can import their CV and project notes and ask follow-up questions in text or voice.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The Tauri shell hosts the React interface. Python workers connect microphone or headset capture, local transcription, NVIDIA-hosted responses, speech synthesis, and the lip-synced virtual camera. I coordinate worker loading, playback, and the first playable video frames.</p>
+      <p class="tools">React · TypeScript · Tauri · Python · NVIDIA inference</p>
+<img src="assets/twin-conversation.webp" alt="TWIN AI Studio public interface" loading="lazy"><div class="outlinks">
+<a class="inline" href="https://github.com/BYPASS-IDC/TWIN-AI" target="_blank" rel="noopener" aria-describedby="new-tab-note">Source code<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://github.com/BYPASS-IDC/TWIN-AI/blob/main/VALIDATION.md" target="_blank" rel="noopener" aria-describedby="new-tab-note">Validation report<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://twinaistudio.com/media/launch-film.mp4" target="_blank" rel="noopener" aria-describedby="new-tab-note">Demo film<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>      </div>    </div>
+  </details>
+</article>
+<article class="project" id="automated-database-backup" data-domain="Infrastructure">
+  <div class="card-top"><span class="label">Infrastructure</span></div>
+  <h2>Automated Database Backup System</h2>
+  <p class="brief">Verified local backups for MariaDB.</p>
+  <p class="credit">Infrastructure engineer</p>
+  <p class="contribution">I automated the steps from stopping MariaDB for a consistent backup to downloading and checking the archive. If the database was running before the backup, the script attempts to bring it back online even when a step fails.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The PowerShell script uses the Pterodactyl API to request a server backup and wait for completion. It checks the download against the available backup metadata before remote cleanup and applies a retention policy to local copies.</p>
+      <p class="tools">PowerShell · MariaDB · Pterodactyl API</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="zenix" data-domain="Infrastructure">
+  <div class="card-top"><span class="label">Infrastructure</span></div>
+  <h2>Zenix</h2>
+  <p class="brief">Hosting automation &amp; provisioning.</p>
+  <p class="credit">Full-stack engineer</p>
+  <p class="contribution">Built a client portal and staff dashboard around the Pterodactyl API. Customers can inspect their servers and open tickets. Staff can provision, suspend, resize, or restore a server in the same workflow.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>Account and resource-limit checks run before server changes. Live updates keep the customer view in step with staff actions.</p>
+      <p class="tools">Node.js · Pterodactyl API · Real-time updates</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="optiraffine" data-domain="Business software">
+  <div class="card-top"><span class="label">Business software</span></div>
+  <h2>Optiraffiné</h2>
+  <p class="brief">Eyewear catalog &amp; appointments.</p>
+  <p class="credit">Lead full-stack developer · client project</p>
+  <p class="contribution">Owned the requirements, development, and deployment of a Moroccan optical practice’s website. A visitor can browse frames in the multilingual catalog and book an appointment from the same site.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>I connected the customer-facing screens to the catalog and scheduling workflow, then handled deployment and application security.</p>
+      <p class="tools">Full-stack web · Localization · Booking</p>
+<div class="outlinks">
+<a class="inline" href="https://optiraffine.ma" target="_blank" rel="noopener" aria-describedby="new-tab-note">View project<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>      </div>    </div>
+  </details>
+</article>
+<article class="project" id="akstreamers" data-domain="Real-time systems">
+  <div class="card-top"><span class="label">Real-time systems</span></div>
+  <h2>AK Streamers</h2>
+  <p class="brief">Creator platform and browser extension.</p>
+  <p class="credit">Founder, lead architect &amp; systems engineer</p>
+  <p class="contribution">I founded AK Streamers in 2022. I designed and built the extension, APIs, and real-time services, and I operate the network and databases they depend on. Device heartbeats let the services track active clients. WebSockets synchronize session state.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>From 6 November to 6 December 2026, I recorded approximately 496 million Cloudflare edge requests, 477.5 million or more dynamic origin requests, and over 230,000 unique visitors. These are founder-reported figures.</p>
+      <p class="tools">Manifest V3 · WebSockets · PostgreSQL · Nginx · Cloudflare</p>
+<img src="assets/ak-public.webp" alt="AK Streamers public interface" loading="lazy"><div class="outlinks">
+<a class="inline" href="https://akstreamers.net" target="_blank" rel="noopener" aria-describedby="new-tab-note">Visit platform<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>      </div>    </div>
+  </details>
+</article>
+<article class="project" id="third-eye" data-domain="Developer tools">
+  <div class="card-top"><span class="label">Developer tools</span></div>
+  <h2>SmartKey’s Third Eye</h2>
+  <p class="brief">Voice-controlled desktop coding assistant.</p>
+  <p class="credit">Designer &amp; developer</p>
+  <p class="contribution">I built a Windows widget for working through programming questions with selected text, screen captures, and typed or spoken requests.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The assistant can search documentation, run programs in a sandbox, and bring compiler errors and command output back into the conversation. The terminal view lets me inspect what actually ran.</p>
+      <p class="tools">Tauri · NVIDIA inference · Transcription · Sandboxed code execution</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="rbx-store" data-domain="Business software">
+  <div class="card-top"><span class="label">Business software</span></div>
+  <h2>RBX Store</h2>
+  <p class="brief">Digital commerce &amp; order management.</p>
+  <p class="credit">Creator &amp; full-stack developer</p>
+  <p class="contribution">Integrated PayPal and Braintree with orders, PDF receipts, and account-linked support tickets. Staff can follow a purchase through fulfillment and the support conversation that follows.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>Node.js and Express run the checkout and order workflows. SQLite stores the records and Socket.IO delivers staff notifications.</p>
+      <p class="tools">Node.js · Express · SQLite · Socket.IO</p>
+<div class="outlinks">
+<a class="inline" href="https://rbxstore.net" target="_blank" rel="noopener" aria-describedby="new-tab-note">View project<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>      </div>    </div>
+  </details>
+</article>
+<article class="project" id="mogadelivery" data-domain="Business software">
+  <div class="card-top"><span class="label">Business software</span></div>
+  <h2>MogaDelivery</h2>
+  <p class="brief">Dispatch &amp; driver management.</p>
+  <p class="credit">Full-stack developer</p>
+  <p class="contribution">Modeled a delivery around its handoffs. A dispatcher reviews the fee, assigns a driver, and prints a label. Drivers see the delivery details for their assignments.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>Built the role-specific dashboards, account verification, password recovery, and fee interfaces using Node.js, Express, and EJS.</p>
+      <p class="tools">Node.js · Express · EJS</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="shorts-generator" data-domain="AI &amp; media">
+  <div class="card-top"><span class="label">AI &amp; media</span></div>
+  <h2>Shorts Generator</h2>
+  <p class="brief">Speech-aligned video editing.</p>
+  <p class="credit">Desktop tool developer</p>
+  <p class="contribution">Built a Python desktop tool that turns a long recording into captioned vertical clips. Whisper transcripts, speech activity, and keyword timing guide segment selection.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The batch pipeline reframes the picture, renders captions, and exports 1080 × 1920 MP4s. The editor can adjust clipping settings before a batch runs.</p>
+      <p class="tools">Python · Whisper · MoviePy</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="crackme" data-domain="Cybersecurity">
+  <div class="card-top"><span class="label">Cybersecurity</span></div>
+  <h2>CrackMe Reverse Engineering Lab</h2>
+  <p class="brief">From C source to Windows binaries.</p>
+  <p class="credit">Challenge author &amp; reverse engineer</p>
+  <p class="contribution">I wrote C challenges and traced their compiled checks in IDA. I also built a Python command-line tool to inspect the application tickets Steam issues for games on my account.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The collection includes five C source files, an IDA analysis database for the hard challenge, and reference tables for translating values between ASCII, hex, and binary.</p>
+<h3>Steam ticket inspection tool</h3><p>I built <code>steam_denuvo.py.txt</code> to study what Steam returned when I requested an encrypted ticket for a game I owned. I used it to look up games by title, request a ticket for the selected app ID, and save the returned bytes as Base64 for later inspection.</p>
+      <p class="tools">C · Python · IDA · Steam API · Static binary analysis</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="triagekit" data-domain="Developer tools">
+  <div class="card-top"><span class="label">Developer tools</span></div>
+  <h2>TriageKit</h2>
+  <p class="brief">Defensive code review.</p>
+  <p class="credit">Security tooling developer</p>
+  <p class="contribution">Built an open-source Python toolkit for reviewing pull requests, repositories, and authorized web applications.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>Static checks, taint tracking, and OSV dependency data help developers prioritize findings during review.</p>
+      <p class="tools">Python · OSV · Static analysis</p>
+<div class="outlinks">
+<a class="inline" href="https://github.com/BYPASS-IDC/triagekit/" target="_blank" rel="noopener" aria-describedby="new-tab-note">View project<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>      </div>    </div>
+  </details>
+</article>
+<article class="project" id="windows-process-watcher" data-domain="Developer tools">
+  <div class="card-top"><span class="label">Developer tools</span></div>
+  <h2>Windows Process Watcher</h2>
+  <p class="brief">Process history for Windows troubleshooting.</p>
+  <p class="credit">Systems developer</p>
+  <p class="contribution">I built a PowerShell tool to answer a question Task Manager makes hard to revisit later. Which process ran, how was it launched, and when did it disappear?</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The watcher compares process snapshots and writes a CSV with the executable path, command line, and first and last observation times. Exclusions keep routine browser and Windows activity out of the log.</p>
+      <p class="tools">PowerShell · Windows CIM · CSV</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="multiplayer-quiz-platform" data-domain="Real-time systems">
+  <div class="card-top"><span class="label">Real-time systems</span></div>
+  <h2>Multiplayer quiz platform</h2>
+  <p class="brief">Synchronized game sessions.</p>
+  <p class="credit">Backend &amp; dashboard developer</p>
+  <p class="contribution">Built a Socket.IO server and host dashboard for live quizzes. Players submit votes while the host controls the timer and locks each answer.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The server settles each round and broadcasts the updated session state so participants see the same outcome.</p>
+      <p class="tools">Socket.IO · Node.js · Session state</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="musicbypass" data-domain="Business software">
+  <div class="card-top"><span class="label">Business software</span></div>
+  <h2>MusicBypass</h2>
+  <p class="brief">Releases, downloads &amp; support.</p>
+  <p class="credit">Web developer</p>
+  <p class="contribution">Built the release and support site for MusicBypass. A user can find a download, inspect what changed, and follow the setup guide.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The backend reads a release manifest and GitHub release notes. EJS renders the available versions and handles missing release data.</p>
+      <p class="tools">Node.js · EJS · GitHub API</p>
+<div class="outlinks">
+<a class="inline" href="https://musicbypass.online/" target="_blank" rel="noopener" aria-describedby="new-tab-note">View project<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>      </div>    </div>
+  </details>
+</article>
+<article class="project" id="adrenalinx" data-domain="Real-time systems">
+  <div class="card-top"><span class="label">Real-time systems</span></div>
+  <h2>AdrenalinX</h2>
+  <p class="brief">Community operations.</p>
+  <p class="credit">Bot &amp; dashboard developer</p>
+  <p class="contribution">Connected a Discord bot to a browser dashboard for reaction roles, moderation rules, support tickets, and giveaways.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The bot’s commands and events share settings with the dashboard. Additional modules track text and voice activity, leaderboards, and a virtual economy.</p>
+      <p class="tools">Discord · Node.js · Event-driven systems</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="binance-market-analyzer" data-domain="Developer tools">
+  <div class="card-top"><span class="label">Developer tools</span></div>
+  <h2>Binance Market Analyzer</h2>
+  <p class="brief">Market data &amp; analytics.</p>
+  <p class="credit">CLI developer</p>
+  <p class="contribution">Built a command-line tool to analyze Binance candlestick data, compare assets, and calculate RSI, MACD, and Bollinger Bands.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The Node.js client fetches market data with retry logic, calculates cross-asset correlation, and renders terminal charts.</p>
+      <p class="tools">Node.js · Market data · Statistics</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="paper-trading-simulator" data-domain="Developer tools">
+  <div class="card-top"><span class="label">Developer tools</span></div>
+  <h2>Binance Paper-Trading Simulator</h2>
+  <p class="brief">Trading strategy simulation.</p>
+  <p class="credit">Backend developer</p>
+  <p class="contribution">I built a simulation mode that runs trading decisions against a virtual portfolio using Binance market data. Each cycle shows how the decisions changed the value of the holdings.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>The Node.js loop scans the market, evaluates existing holdings, and records simulated trades. The terminal shows portfolio value and profit or loss in USDT.</p>
+      <p class="tools">Node.js · Binance API · Simulation</p>
+    </div>
+  </details>
+</article>
+<article class="project" id="moviebypass" data-domain="AI &amp; media">
+  <div class="card-top"><span class="label">AI &amp; media</span></div>
+  <h2>MovieBypass</h2>
+  <p class="brief">Movie and TV discovery with Watch Together · Retired.</p>
+  <p class="credit">Lead systems developer · retired</p>
+  <p class="contribution">Built catalog search and Discord-linked watchlists for a movie and TV discovery app, then packaged the web experience as a Windows desktop application.</p>
+  <details>
+    <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
+    <div class="detail-body">
+<p>Developed the EJS interface and investigated bandwidth consumption under concurrent video traffic. For Watch Together, I used Socket.IO to track play, pause, and seek updates in a shared viewing session.</p>
+      <p class="tools">Socket.IO · EJS · Windows desktop · Media delivery</p>
+    </div>
+  </details>
+</article>
+          </div>
+          <p id="no-results" hidden>
+            No matching projects. Try another name or discipline.
+            <button id="clear" type="button">Clear filters</button>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="shell">
+        <div class="contact-grid">
+          <div>
+            <p class="label">Contact</p>
+            <h2>Work with me.</h2>
+            <p>I'm based in Morocco and open to remote engineering roles and contracts.</p>
+            <a class="mail" href="mailto:dexter.ali001@gmail.com"
+              >dexter.ali001@gmail.com<svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
+          </div>
+          <div class="footer-links">
+            <a
+              class=""
+              href="assets/application-cv.pdf"
+              target="_blank"
+              rel="noopener"
+              aria-describedby="new-tab-note"
+              >Application CV · 2 pages<svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg></a
+            ><a
+              class=""
+              href="assets/engineering-portfolio.pdf"
+              target="_blank"
+              rel="noopener"
+              aria-describedby="new-tab-note"
+              >Extended CV · 3 pages<svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg></a
+            ><a class="" href="https://www.linkedin.com/in/alialaoui001/"
+              >LinkedIn<svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+                <path d="M6 18 18 6M7 6h11v11" /></svg></a
+            ><a class="" href="https://github.com/alidexter001"
+              >GitHub<svg aria-hidden="true" class="ic" viewBox="0 0 24 24">
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="footline"><strong>Ali Alaoui</strong><a href="#top">Back to top ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
