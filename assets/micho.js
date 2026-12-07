@@ -12,7 +12,7 @@
       <p class="mc-availability" role="status" hidden></p>
       <div class="mc-scroll"><div class="mc-log" role="log" aria-live="polite" aria-relevant="additions"></div>
       <div class="mc-status" role="status" hidden><span class="mc-sr">Micho is typing…</span><span class="mc-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-      <div class="mc-prompts"><button type="button">What did Ali build at TWIN AI?</button><button type="button">Tell me about his infrastructure work.</button></div></div>
+      <div class="mc-prompts" role="group" aria-label="Suggested questions" hidden><button type="button"></button><button type="button"></button></div></div>
       <form><label class="mc-sr" for="mc-question">Your portfolio question</label><input autocomplete="off" maxlength="1600" id="mc-question" placeholder="Ask about Ali’s work…" required><button type="submit" aria-label="Send question">↑</button></form>
       <details class="mc-note" id="micho-story"><summary>In memory of Micho</summary><p>Micho was Ali’s tuxedo cat. After he passed away, Ali created this guide in his memory.</p></details>
     </section>`;
@@ -27,6 +27,47 @@
   const welcomeDelayMs=5000;
   let welcomeTimer, welcomePending=true;
   const history=[];
+  const questions=[
+    'How does AK Streamers know which devices are still online?',
+    'Where do WebSockets fit into an AK Streamers session?',
+    'How does a spoken question become a video reply in TWIN AI?',
+    'Which parts of TWIN AI run on the user’s own PC?',
+    'How can Optiworld trace a cash correction after the till balances?',
+    'What happens to MariaDB if a backup fails halfway through?',
+    'How does Ali check that a downloaded backup is intact?',
+    'How does an RBX Store payment become a receipt and a support ticket?',
+    'What can Zenix staff do when a customer needs a bigger server?',
+    'How does MogaDelivery hand an order from dispatcher to driver?',
+    'How does Shorts Generator decide where a clip should start?',
+    'What can Ali’s process watcher tell me after a program has closed?',
+    'How does Third Eye use a screenshot to help with a coding question?',
+    'What happens when the host locks an answer in Ali’s live quiz?',
+    'How does a shopper go from browsing frames to booking at Optiraffiné?',
+    'What does TriageKit check when a pull request comes in?',
+    'How did Ali turn MovieBypass into a Windows app?',
+    'How does Ali’s trading simulator track gains without spending money?',
+    'Which two projects would you pick for a full-stack interview with Ali?',
+    'What did Ali build that puts his cloud architecture credentials to work?'
+  ];
+  const prompts=el('.mc-prompts');
+  const seenKey='micho:questions:'+site.pathname;
+  let seen=[];
+  function suggestPair() {
+    try {
+      const saved=JSON.parse(localStorage.getItem(seenKey));
+      if(Array.isArray(saved))seen=[...new Set(saved.filter(q=>questions.includes(q)))];
+    } catch {}
+    const previousPair=seen.slice(-2);
+    for(const button of prompts.querySelectorAll('button')) {
+      if(seen.length===questions.length)seen=[];
+      const pool=questions.filter(q=>!seen.includes(q) && !previousPair.includes(q));
+      const question=pool[Math.floor(Math.random()*pool.length)];
+      button.textContent=question;
+      seen.push(question);
+    }
+    try {localStorage.setItem(seenKey,JSON.stringify(seen));} catch {}
+    prompts.hidden=false;
+  }
   function controls() {
     el('form button').disabled=busy || state!=='awake';
     widget.querySelectorAll('.mc-prompts button').forEach(b=>b.disabled=busy || state!=='awake');
@@ -84,6 +125,7 @@
   function open(value, focus=true) {
     clearTimeout(welcomeTimer);
     welcomePending=false;
+    if(value && !expanded && !busy)suggestPair();
     expanded=value;
     launch.inert=value;launch.setAttribute('aria-expanded',String(value));
     if(!value && focus)launch.focus({preventScroll:true});
@@ -126,7 +168,13 @@
       const a=document.createElement('a');a.href=new URL(ref.url,site).href;a.textContent=ref.title+' ↗';
       a.target='_blank';a.rel='noopener';msg.append(a);
     }
-    log.append(msg);el('.mc-scroll').scrollTop=el('.mc-scroll').scrollHeight;
+    log.append(msg);
+    const scroll=el('.mc-scroll');
+    scroll.scrollTop=scroll.scrollHeight;
+    if(role==='assistant') {
+      const clipped=scroll.getBoundingClientRect().top-msg.getBoundingClientRect().top;
+      if(clipped>0)scroll.scrollTop-=clipped;
+    }
   }
   async function ask(text) {
     if(!text||busy||state!=='awake')return;
@@ -146,10 +194,12 @@
       }
       const data=await r.json();
       if(typeof data.answer!=='string'||!Array.isArray(data.sources))throw Error('Micho couldn’t read that answer. Please try again.');
+      if(expanded)suggestPair();
       add('assistant',data.answer,data.sources);history.push(question,{role:'assistant',content:data.answer.slice(0,2000)});
       if(history.length>8)history.splice(0,2);
       availability('awake');avatar(el('.mc-head img'),'wink');
     } catch(err) {
+      prompts.hidden=false;
       if(err instanceof TypeError||err.name==='AbortError')availability('sleeping');
       const explanation=state==='sleeping'?'Your question didn’t go through. You can send it again when I wake up.':err.message;
       add('assistant',explanation,[{title:'Experience',url:'index.html#experience'}]);
