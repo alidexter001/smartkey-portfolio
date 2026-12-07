@@ -164,8 +164,11 @@
     const speaker=document.createElement('b');speaker.textContent=role==='user'?'You':'Micho';
     const body=document.createElement('p');body.textContent=text;msg.append(speaker,body);
     for(const ref of links){
-      if(!/^(?:index|work)\.html#[\w-]+$/.test(ref.url))continue;
-      const a=document.createElement('a');a.href=new URL(ref.url,site).href;a.textContent=ref.title+' ↗';
+      if(typeof ref?.url!=='string' || typeof ref.title!=='string')continue;
+      let target;
+      try {target=new URL(ref.url,site);} catch {continue;}
+      if(!['https:','http:','mailto:'].includes(target.protocol) || target.username || target.password)continue;
+      const a=document.createElement('a');a.href=target.href;a.textContent=ref.title+' ↗';
       a.target='_blank';a.rel='noopener';msg.append(a);
     }
     log.append(msg);
