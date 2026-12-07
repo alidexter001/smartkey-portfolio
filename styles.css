@@ -59,6 +59,24 @@ summary,
 select {
   cursor: pointer;
 }
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  :root {
+    --paper-action: url("assets/cursors/paper-link.svg") 8 4, pointer;
+    --paper-text: url("assets/cursors/paper-text.svg") 12 12, text;
+    --paper-disabled: url("assets/cursors/paper-disabled.svg") 12 12, not-allowed;
+    cursor: url("assets/cursors/paper-arrow.svg") 2 2, default;
+  }
+  a[href], button, summary, select, [role="button"], .micho button:enabled, .micho details.mc-note summary {
+    cursor: var(--paper-action);
+  }
+  textarea, input:not([type]), input:is([type="text"], [type="search"], [type="email"]),
+  [contenteditable="true"], .detail-body p, .mc-msg p {
+    cursor: var(--paper-text);
+  }
+  :is(button, input, select, textarea):disabled, [aria-disabled="true"], .micho #mc-panel button:disabled {
+    cursor: var(--paper-disabled);
+  }
+}
 button {
   color: inherit;
 }

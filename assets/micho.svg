@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 218" role="img" aria-labelledby="name">
+<title id="name">Micho, a tuxedo cat with bright green eyes and a pink nose</title>
+<defs>
+ <linearGradient id="coat" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#514e59"/><stop offset=".58" stop-color="#37343e"/><stop offset="1" stop-color="#4d4143"/></linearGradient>
+ <linearGradient id="milk" x2=".24" y2="1"><stop stop-color="#fff5e8"/><stop offset=".76" stop-color="#f1e4df"/><stop offset="1" stop-color="#d8cad1"/></linearGradient>
+ <linearGradient id="ear" x2=".2" y2="1"><stop stop-color="#c98490"/><stop offset=".7" stop-color="#f1bdb6"/></linearGradient>
+ <linearGradient id="iris" x2=".28" y2="1"><stop stop-color="#788549"/><stop offset=".5" stop-color="#aabc64"/><stop offset="1" stop-color="#e4de8a"/></linearGradient>
+ <linearGradient id="nose" x2=".5" y2="1"><stop stop-color="#facbc2"/><stop offset="1" stop-color="#d59693"/></linearGradient>
+ <clipPath id="head"><path d="M12 80Q12 45 43 45H161Q192 45 192 80V177Q192 210 160 210H44Q12 210 12 177Z"/></clipPath>
+ <g id="eye"><ellipse rx="19" ry="20" fill="#302b34"/><ellipse cy="1" rx="17.6" ry="18" fill="url(#iris)"/><path d="M-11-12Q-1-23 11-10Q18-1 13 7L9 7V11H2V13H-6V10H-10V6H-13V-7Z" fill="#34313e"/><path d="M2-13h3v-2h4v2h3v4H9v2H5v-2H2Z" fill="#fff1e2"/><path d="M-10-6h2v-2h2v2h2v2h-2v2h-2v-2h-2Z" fill="#bacb7c"/></g>
+</defs>
+<style>
+#eyes .open{transform-box:fill-box;transform-origin:center} .shut,.tongue{display:none}
+#happy:target~.face .tongue,#hello:target~.face .tongue{display:inline}
+#wink:target~.face .eye-l .open,#rest:target~.face .open{display:none}
+#wink:target~.face .eye-l .shut,#rest:target~.face .shut{display:inline}
+#idle:target~.face .open{animation:blink 6.7s infinite}
+#thinking:target~.face #eyes{animation:look 2s ease-in-out infinite alternate}
+.dream{display:none}
+#sleep:target~.face .open{display:none}
+#sleep:target~.face .shut,#sleep:target~.dream{display:inline}
+#sleep:target~.face .shut{transform:scaleY(-1);stroke:#cabdc2;stroke-width:3}
+.dream{fill:none;stroke:#927184;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@keyframes blink{0%,48%,51%,100%{transform:scaleY(1)}49.5%{transform:scaleY(.09)}}
+@keyframes look{to{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){#idle:target~.face .open,#thinking:target~.face #eyes{animation:none}}
+</style>
+<g id="idle"/><g id="wink"/><g id="happy"/><g id="rest"/><g id="hello"/><g id="thinking"/><g id="sleep"/>
+<g class="face">
+ <g id="left-ear"><path d="M5 78V17Q5 7 15 7H28Q32 7 36 12L57 34Q61 37 61 45V66Z" fill="url(#coat)" stroke="#44414b" stroke-width="2.5"/><path d="M16 59V18H26V21H29V24H32V27H35V30H38V33H42V36H46V39H50V54Z" fill="url(#ear)" stroke="#322e36" stroke-width="2"/></g>
+ <use href="#left-ear" transform="translate(204 0) scale(-1 1)"/>
+ <g clip-path="url(#head)"><path fill="url(#coat)" d="M10 42h185v172H10z"/>
+ <path fill="url(#milk)" d="M8 148H29V142H45V138H69V134H75V129H81V124H86V77H92V70H106V80H116V124H124V130H130V134H136V138H161V142H177V148H196V215H8Z"/>
+ <g fill="#e9aaa8" opacity=".81"><path d="M32 145h22v2h4v10h-4v2H32v-2h-4v-10h4Z"/><path d="M149 145h22v2h4v10h-4v2h-22v-2h-4v-10h4Z"/></g></g>
+ <g id="eyes"><g class="eye-l" transform="translate(59 119)"><g class="open"><use href="#eye"/></g><path class="shut" d="M-15 3Q-1-10 14 1" fill="none" stroke="#28232d" stroke-width="4.5" stroke-linecap="round"/></g><g transform="translate(145 119)"><g class="open"><use href="#eye"/></g><path class="shut" d="M-15 1Q0-10 15 3" fill="none" stroke="#28232d" stroke-width="4.5" stroke-linecap="round"/></g></g>
+ <g class="tongue"><path d="M82 154Q84 177 102 177Q119 177 122 154Z" fill="#86454a"/><path d="M89 167Q102 160 115 167Q110 174 102 174Q94 174 89 167Z" fill="#dc8e8c"/></g>
+ <path d="M102 142v10M102 152Q99 159 87 159Q75 159 74 148M102 152Q107 159 118 159Q130 159 132 148" fill="none" stroke="#42383d" stroke-width="3.3" stroke-linecap="round"/>
+ <path d="M92 135Q92 132 96 132H109Q113 132 113 135V138Q113 140 109 140H107V143Q107 146 104 146H100Q97 146 97 143V140H95Q92 140 92 138Z" fill="url(#nose)"/>
+</g><g class="dream"><path d="M105 37h8l-8 8h8m8-20h11l-11 11h11m9-29h14l-14 14h14"/></g></svg>
