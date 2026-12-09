@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Automated Database Backup System — Verified local backups for MariaDB | Ali Alaoui</title>
+  <meta name="description" content="Ali Alaoui’s work on Automated Database Backup System. I automated the steps from stopping MariaDB for a consistent backup to downloading and checking the archive. If the database was running before the backup, the script attempts to bring it back online even when a step fails.">
+  <link rel="canonical" href="https://alialaoui.is-a.dev/projects/automated-database-backup.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Automated Database Backup System — Verified local backups for MariaDB | Ali Alaoui">
+  <meta property="og:description" content="Ali Alaoui’s work on Automated Database Backup System. I automated the steps from stopping MariaDB for a consistent backup to downloading and checking the archive. If the database was running before the backup, the script attempts to bring it back online even when a step fails.">
+  <meta property="og:url" content="https://alialaoui.is-a.dev/projects/automated-database-backup.html">
+  <meta property="og:image" content="https://alialaoui.is-a.dev/assets/portfolio-preview.jpg">
+  <meta property="og:image:alt" content="Ali Alaoui, full-stack software and infrastructure engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../assets/micho.css">
+  <script defer src="../assets/micho.js" data-api="https://mchichou.duckdns.org/api/micho"></script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@id": "https://alialaoui.is-a.dev/projects/automated-database-backup.html#article", "@type": "Article", "articleSection": "Infrastructure", "author": {"@id": "https://alialaoui.is-a.dev/#ali-alaoui", "@type": "Person", "name": "Ali Alaoui", "url": "https://alialaoui.is-a.dev/"}, "description": "Ali Alaoui\u2019s work on Automated Database Backup System. I automated the steps from stopping MariaDB for a consistent backup to downloading and checking the archive. If the database was running before the backup, the script attempts to bring it back online even when a step fails.", "headline": "Automated Database Backup System \u2014 Verified local backups for MariaDB", "image": "https://alialaoui.is-a.dev/assets/portfolio-preview.jpg", "mainEntityOfPage": "https://alialaoui.is-a.dev/projects/automated-database-backup.html"}
+  </script>
+</head>
+<body>
+  <span id="new-tab-note" hidden>Opens in a new tab.</span>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><nav class="shell nav" aria-label="Portfolio navigation">
+    <a class="wordmark" href="../index.html"><span class="monogram">aa<span>.</span></span>Ali Alaoui</a>
+    <a class="nav-contact" href="../work.html">Project library</a>
+  </nav></header>
+  <main id="main">
+    <article>
+      <div class="work-intro"><div class="shell">
+        <p>Infrastructure</p><h1>Automated Database Backup System</h1>
+        <p>Verified local backups for MariaDB.</p><p>Ali Alaoui · Infrastructure engineer</p>
+      </div></div>
+      <div class="paper project-area"><div class="shell project-story">
+        <h2>What I built</h2><p>I automated the steps from stopping MariaDB for a consistent backup to downloading and checking the archive. If the database was running before the backup, the script attempts to bring it back online even when a step fails.</p>
+<p>The PowerShell script uses the Pterodactyl API to request a server backup and wait for completion. It checks the download against the available backup metadata before remote cleanup and applies a retention policy to local copies.</p>
+<p class="tools">PowerShell · MariaDB · Pterodactyl API</p>
+        <p><a class="inline" href="../index.html#experience">Ali’s engineering experience</a></p>
+      </div></div>
+    </article>
+  </main>
+</body>
+</html>

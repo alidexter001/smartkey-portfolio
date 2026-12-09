@@ -1,0 +1,29 @@
+# Ali Alaoui — engineering portfolio
+
+> Full-stack software and infrastructure engineer based in Morocco.
+
+## Profile
+- [Skills and experience](https://alialaoui.is-a.dev/): Engineering background and employment history.
+- [Credentials](https://alialaoui.is-a.dev/#credentials): Certificate titles with individual verification links.
+- [Project library](https://alialaoui.is-a.dev/work.html): Public examples selected by Ali.
+
+## Engineering projects
+- [Optiworld Gestion](https://alialaoui.is-a.dev/projects/optiworld-gestion.html): Payments & cash reconciliation.
+- [TWIN AI Studio](https://alialaoui.is-a.dev/projects/twin-ai.html): Multilingual Windows voice and video application.
+- [Automated Database Backup System](https://alialaoui.is-a.dev/projects/automated-database-backup.html): Verified local backups for MariaDB.
+- [Zenix](https://alialaoui.is-a.dev/projects/zenix.html): Hosting automation & provisioning.
+- [Optiraffiné](https://alialaoui.is-a.dev/projects/optiraffine.html): Eyewear catalog & appointments.
+- [AK Streamers](https://alialaoui.is-a.dev/projects/akstreamers.html): Creator platform and browser extension.
+- [SmartKey’s Third Eye](https://alialaoui.is-a.dev/projects/third-eye.html): Voice-controlled desktop coding assistant.
+- [RBX Store](https://alialaoui.is-a.dev/projects/rbx-store.html): Digital commerce & order management.
+- [MogaDelivery](https://alialaoui.is-a.dev/projects/mogadelivery.html): Dispatch & driver management.
+- [Shorts Generator](https://alialaoui.is-a.dev/projects/shorts-generator.html): Speech-aligned video editing.
+- [CrackMe Reverse Engineering Lab](https://alialaoui.is-a.dev/projects/crackme.html): From C source to Windows binaries.
+- [TriageKit](https://alialaoui.is-a.dev/projects/triagekit.html): Defensive code review.
+- [Windows Process Watcher](https://alialaoui.is-a.dev/projects/windows-process-watcher.html): Process history for Windows troubleshooting.
+- [Multiplayer quiz platform](https://alialaoui.is-a.dev/projects/multiplayer-quiz-platform.html): Synchronized game sessions.
+- [MusicBypass](https://alialaoui.is-a.dev/projects/musicbypass.html): Releases, downloads & support.
+- [AdrenalinX](https://alialaoui.is-a.dev/projects/adrenalinx.html): Community operations.
+- [Binance Market Analyzer](https://alialaoui.is-a.dev/projects/binance-market-analyzer.html): Market data & analytics.
+- [Binance Paper-Trading Simulator](https://alialaoui.is-a.dev/projects/paper-trading-simulator.html): Trading strategy simulation.
+- [MovieBypass](https://alialaoui.is-a.dev/projects/moviebypass.html): Movie and TV discovery with Watch Together · Retired.
