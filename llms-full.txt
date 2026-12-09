@@ -1,0 +1,418 @@
+# Ali Alaoui — full-stack software and infrastructure engineer
+
+> I’ve worked on 300+ projects and earned 28 certifications. I build the interfaces people use and the backend services that keep them running.
+
+I'm based in Morocco and open to remote engineering roles and contracts.
+
+[Engineering portfolio](https://alialaoui.is-a.dev/) · [Contact Ali](https://alialaoui.is-a.dev/#contact)
+
+## Engineering expertise
+
+### Architecture & engineering
+
+I design the boundaries between the interface, services, and data.
+Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization
+
+### Frontend & desktop
+
+I build browser extensions, desktop applications, and responsive interfaces.
+React · Next.js · Redux · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Sass · Tauri · Chrome Manifest V3 and Firefox extension APIs
+
+### Backend & APIs
+
+I build authenticated APIs and keep connected clients in sync.
+Node.js · Express · Fastify · Python · FastAPI · Flask · C# and .NET Web APIs · REST · JSON · WebSockets · Server-Sent Events
+
+### Databases & analytics
+
+I model business records, index the queries staff use, and make corrections traceable.
+SQL · Relational modeling · Indexing · Database optimization · Data analysis · PostgreSQL · D1 · SQLite · MariaDB · MongoDB · Redis
+
+### Infrastructure & security
+
+I deploy and troubleshoot the systems my applications run on.
+Linux · Windows Server · ARM64 and x86-64 · Docker · Nginx · WireGuard · Cloudflare · DNS · Pterodactyl · Backups · MFA · Server hardening · Network security · Firewall rules and rate limiting · Reverse engineering · Static binary analysis (IDA)
+
+### AI & automation
+
+I connect models to tools and verify the outputs of multi-step workflows.
+LLM integration · Context and prompt engineering · AI agents · Tool calling · Speech transcription and synthesis · Real-time audio and video · NVIDIA-hosted inference
+
+### Testing & delivery
+
+I test interfaces and services, automate releases, and investigate regressions.
+Unit, integration and end-to-end tests · pytest · Mocha · Chai.js · Playwright · Git · GitHub Actions · CI/CD
+
+### Languages & scripting
+
+I use compiled languages for systems work and shell scripts for repeatable operations.
+C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
+
+## How I work
+
+My work usually starts with a conversation about how someone does their job.
+A dispatcher needs to hand an order to a driver. An optician needs to trace a payment after the register closes. I map those steps before choosing what to build. Then I write the application, deploy it, and stay involved when something goes wrong.
+
+## Experience
+
+### Independent full-stack & infrastructure engineer
+
+Freelance · Morocco · Jan 2020 — present
+
+I take client work from requirements through deployment. For an optical practice, that meant connecting a multilingual frame catalog to appointment booking. For hosting clients, it meant turning staff operations into a self-service portal.
+
+### Founder, lead architect & systems engineer
+
+AK Streamers · 2022 — present
+
+I founded the platform and own the extension, backend services, PostgreSQL database, and production infrastructure. I investigate issues across all four.
+
+### Founder & lead engineer
+
+TWIN AI Studio · 2026 — present
+
+I built and released the open-source Windows application, from the React interface to the local speech and video workers. I maintain its tests and release pipeline.
+
+### Self-directed study
+
+Computer science & software engineering · 2011 — present
+
+I learn through independent projects, infrastructure labs, and production operations. I work in Arabic, French, and English.
+
+## Credentials
+
+28 confirmed certifications. Individual credential records are grouped below by issuer.
+
+### The Linux Foundation
+
+- [LFD121: Developing Secure Software](https://www.credly.com/badges/9752cd08-4b9b-4eb6-a144-2655ea30e695)
+
+### HackerRank
+
+- [Software Engineer](https://www.hackerrank.com/certificates/e9178f23e9ca)
+- [Frontend Developer (React)](https://www.hackerrank.com/certificates/ff2142415c08)
+
+### OpenAI
+
+- [Agents and Workflows](https://oaiacademy.credential.net/52012f00-b41e-400e-8ea9-59a899bd2d72)
+- [Applied AI Foundations](https://oaiacademy.credential.net/327a9192-24b6-40f0-889d-6f1c5ee611e2)
+- [AI Foundations](https://oaiacademy.credential.net/38e5c276-39d9-4e25-b6ed-463f46aaf203)
+
+### Oracle
+
+- [Oracle Cloud Infrastructure Certified Architect Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=8C9322F6A59E84BD9819D28893B78FC58330D771A916C4D76B6D0454CF27288C)
+- [Agentic AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=6E3EECB90D65DF2231801331C5543055DFCCBEF01C1B18F20E3E5E529E482CAB)
+
+### Anthropic
+
+- [Claude Academy: AI Fluency for builders](https://academy.claude.com/verify/ba0de8f1020cbb76c10a7cc6b97d48d1)
+- [Claude Code in Action](https://academy.claude.com/verify/69e18c2dc41cc8f7aabd9437910bcff7)
+- [Claude Code 101](https://academy.claude.com/verify/57038b6a5c47e26dc32c10eb7bba3730)
+- [AI Fluency: Framework and Foundations](https://academy.claude.com/verify/390e54974eb9bfc4b1443412e871d2d9)
+
+### freeCodeCamp
+
+- [Legacy Full-Stack](https://www.freecodecamp.org/certification/alialaoui/full-stack)
+- [Legacy Information Security and Quality Assurance](https://www.freecodecamp.org/certification/alialaoui/information-security-and-quality-assurance)
+- [Backend Development and APIs V8](https://www.freecodecamp.org/certification/alialaoui/back-end-development-and-apis)
+- [Frontend Development Libraries V8](https://www.freecodecamp.org/certification/alialaoui/front-end-development-libraries)
+- [Relational Database V8](https://www.freecodecamp.org/certification/alialaoui/relational-database-v8)
+- [Data Visualization V8](https://www.freecodecamp.org/certification/alialaoui/data-visualization)
+- [Legacy Responsive Web Design V8](https://www.freecodecamp.org/certification/alialaoui/responsive-web-design)
+- [Legacy JavaScript Algorithms and Data Structures V7](https://www.freecodecamp.org/certification/alialaoui/javascript-algorithms-and-data-structures)
+- [Legacy JavaScript Algorithms and Data Structures V8](https://www.freecodecamp.org/certification/alialaoui/javascript-algorithms-and-data-structures-v8)
+- [Backend Development and APIs](https://www.freecodecamp.org/certification/alialaoui/back-end-development-and-apis-v9)
+- [Frontend Development Libraries](https://www.freecodecamp.org/certification/alialaoui/front-end-development-libraries-v9)
+- [Relational Database](https://www.freecodecamp.org/certification/alialaoui/relational-databases-v9)
+- [Responsive Web Design](https://www.freecodecamp.org/certification/alialaoui/responsive-web-design-v9)
+- [JavaScript](https://www.freecodecamp.org/certification/alialaoui/javascript-v9)
+- [Python](https://www.freecodecamp.org/certification/alialaoui/python-v9)
+- [A2 English for Developers](https://www.freecodecamp.org/certification/alialaoui/a2-english-for-developers)
+- [B1 English for Developers](https://www.freecodecamp.org/certification/alialaoui/b1-english-for-developers)
+
+## CVs and professional profiles
+
+- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf)
+- [Extended CV · 4 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf)
+- [LinkedIn](https://www.linkedin.com/in/alialaoui001/)
+- [GitHub](https://github.com/alidexter001)
+
+## Public project case studies
+
+### TWIN AI Studio
+
+AI & media · Founder & lead engineer
+
+Multilingual Windows voice and video application.
+
+I founded TWIN AI Studio and built the Windows app end to end. A person can import their CV and project notes and ask follow-up questions in text or voice.
+
+The Tauri shell hosts the React interface. A local FastAPI service connects the interface to Python workers that coordinate microphone or headset capture, local transcription, NVIDIA-hosted responses, speech synthesis, and the lip-synced virtual camera. I coordinate worker loading, playback, and the first playable video frames.
+
+Technologies: React, TypeScript, Tauri, Python, FastAPI, NVIDIA inference
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/twin-ai.html)
+- [Source code](https://github.com/BYPASS-IDC/TWIN-AI)
+- [Validation report](https://github.com/BYPASS-IDC/TWIN-AI/blob/main/VALIDATION.md)
+- [Demo film](https://twinaistudio.com/media/launch-film.mp4)
+
+### Shorts Generator
+
+AI & media · Desktop tool developer
+
+Speech-aligned video editing.
+
+Built a Python desktop tool that turns a long recording into captioned vertical clips. Whisper transcripts, speech activity, and keyword timing guide segment selection.
+
+The batch pipeline reframes the picture, renders captions, and exports 1080 × 1920 MP4s. The editor can adjust clipping settings before a batch runs.
+
+Technologies: Python, Whisper, MoviePy
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/shorts-generator.html)
+
+### MovieBypass
+
+AI & media · Lead systems developer · retired
+
+Movie and TV discovery with Watch Together · Retired.
+
+Built catalog search and Discord-linked watchlists for a movie and TV discovery app, then packaged the web experience as a Windows desktop application.
+
+Developed the EJS interface and investigated bandwidth consumption under concurrent video traffic. For Watch Together, I used Socket.IO to track play, pause, and seek updates in a shared viewing session.
+
+Technologies: Socket.IO, EJS, Windows desktop, Media delivery
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/moviebypass.html)
+
+### Optiworld Gestion
+
+Business software · Full-stack engineer
+
+Payments & cash reconciliation.
+
+A register can balance at closing and still hide a correction. I modeled credits, payments, adjustments, and cash counts separately, so staff can trace a change back to the client account.
+
+Cloudflare Workers serve the application. D1 stores the ledger and indexes client and credit lookups. Staff sessions use multifactor authentication, and the app generates PDF statements.
+
+Technologies: Cloudflare Workers, D1, SQL
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/optiworld-gestion.html)
+
+### Optiraffiné
+
+Business software · Lead full-stack developer · client project
+
+Eyewear catalog & appointments.
+
+Owned the requirements, development, and deployment of a Moroccan optical practice’s website. A visitor can browse frames in the multilingual catalog and book an appointment from the same site.
+
+I connected the customer-facing screens to the catalog and scheduling workflow, then handled deployment and application security.
+
+Technologies: Full-stack web, Localization, Booking
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/optiraffine.html)
+- [View project](https://optiraffine.ma)
+
+### RBX Store
+
+Business software · Creator & full-stack developer
+
+Digital commerce & order management.
+
+Integrated PayPal and Braintree with orders, PDF receipts, and account-linked support tickets. Staff can follow a purchase through fulfillment and the support conversation that follows.
+
+Node.js and Express run the checkout and order workflows. SQLite stores the records and Socket.IO delivers staff notifications.
+
+Technologies: Node.js, Express, SQLite, Socket.IO
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/rbx-store.html)
+- [View project](https://rbxstore.net)
+
+### MogaDelivery
+
+Business software · Full-stack developer
+
+Dispatch & driver management.
+
+Modeled a delivery around its handoffs. A dispatcher reviews the fee, assigns a driver, and prints a label. Drivers see the delivery details for their assignments.
+
+Built the role-specific dashboards, account verification, password recovery, and fee interfaces using Node.js, Express, and EJS.
+
+Technologies: Node.js, Express, EJS
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/mogadelivery.html)
+
+### MusicBypass
+
+Business software · Web developer
+
+Releases, downloads & support.
+
+Built the release and support site for MusicBypass. A user can find a download, inspect what changed, and follow the setup guide.
+
+The backend reads a release manifest and GitHub release notes. EJS renders the available versions and handles missing release data.
+
+Technologies: Node.js, EJS, GitHub API
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/musicbypass.html)
+- [View project](https://musicbypass.online/)
+
+### CrackMe Reverse Engineering Lab
+
+Cybersecurity · Challenge author & reverse engineer
+
+From C source to Windows binaries.
+
+I wrote C challenges and traced their compiled checks in IDA. I also built a Python command-line tool to inspect the application tickets Steam issues for games on my account.
+
+The collection includes five C source files, an IDA analysis database for the hard challenge, and reference tables for translating values between ASCII, hex, and binary.
+
+#### Steam ticket inspection tool
+
+I built `steam_denuvo.py.txt` to study what Steam returned when I requested an encrypted ticket for a game I owned. I used it to look up games by title, request a ticket for the selected app ID, and save the returned bytes as Base64 for later inspection.
+
+Technologies: C, Python, IDA, Steam API, Static binary analysis
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/crackme.html)
+
+### SmartKey’s Third Eye
+
+Developer tools · Designer & developer
+
+Voice-controlled desktop coding assistant.
+
+I built a Windows widget for working through programming questions with selected text, screen captures, and typed or spoken requests.
+
+The assistant can search documentation, run programs in a sandbox, and bring compiler errors and command output back into the conversation. The terminal view lets me inspect what actually ran.
+
+Technologies: Tauri, NVIDIA inference, Transcription, Sandboxed code execution
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/third-eye.html)
+
+### TriageKit
+
+Developer tools · Security tooling developer
+
+Defensive code review.
+
+Built an open-source Python toolkit for reviewing pull requests, repositories, and authorized web applications.
+
+Static checks, taint tracking, and OSV dependency data help developers prioritize findings during review.
+
+Technologies: Python, OSV, Static analysis
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/triagekit.html)
+- [View project](https://github.com/BYPASS-IDC/triagekit/)
+
+### Windows Process Watcher
+
+Developer tools · Systems developer
+
+Process history for Windows troubleshooting.
+
+I built a PowerShell tool to answer a question Task Manager makes hard to revisit later. Which process ran, how was it launched, and when did it disappear?
+
+The watcher compares process snapshots and writes a CSV with the executable path, command line, and first and last observation times. Exclusions keep routine browser and Windows activity out of the log.
+
+Technologies: PowerShell, Windows CIM, CSV
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/windows-process-watcher.html)
+
+### Binance Market Analyzer
+
+Developer tools · CLI developer
+
+Market data & analytics.
+
+Built a command-line tool to analyze Binance candlestick data, compare assets, and calculate RSI, MACD, and Bollinger Bands.
+
+The Node.js client fetches market data with retry logic, calculates cross-asset correlation, and renders terminal charts.
+
+Technologies: Node.js, Market data, Statistics
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/binance-market-analyzer.html)
+
+### Binance Paper-Trading Simulator
+
+Developer tools · Backend developer
+
+Trading strategy simulation.
+
+I built a simulation mode that runs trading decisions against a virtual portfolio using Binance market data. Each cycle shows how the decisions changed the value of the holdings.
+
+The Node.js loop scans the market, evaluates existing holdings, and records simulated trades. The terminal shows portfolio value and profit or loss in USDT.
+
+Technologies: Node.js, Binance API, Simulation
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/paper-trading-simulator.html)
+
+### Automated Database Backup System
+
+Infrastructure · Infrastructure engineer
+
+Verified local backups for MariaDB.
+
+I automated the steps from stopping MariaDB for a consistent backup to downloading and checking the archive. If the database was running before the backup, the script attempts to bring it back online even when a step fails.
+
+The PowerShell script uses the Pterodactyl API to request a server backup and wait for completion. It checks the download against the available backup metadata before remote cleanup and applies a retention policy to local copies.
+
+Technologies: PowerShell, MariaDB, Pterodactyl API
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/automated-database-backup.html)
+
+### Zenix
+
+Infrastructure · Full-stack engineer
+
+Hosting automation & provisioning.
+
+Built a client portal and staff dashboard around the Pterodactyl API. Customers can inspect their servers and open tickets. Staff can provision, suspend, resize, or restore a server in the same workflow.
+
+Account and resource-limit checks run before server changes. Live updates keep the customer view in step with staff actions.
+
+Technologies: Node.js, Pterodactyl API, Real-time updates
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/zenix.html)
+
+### AK Streamers
+
+Real-time systems · Founder, lead architect & systems engineer
+
+Creator platform and browser extension.
+
+I founded AK Streamers in 2022. I designed and built the extension, APIs, and real-time services, and I operate the network and databases they depend on. Device heartbeats let the services track active clients. WebSockets synchronize session state.
+
+From 6 November to 6 December 2026, I recorded approximately 496 million Cloudflare edge requests, 477.5 million or more dynamic origin requests, and over 230,000 unique visitors. These are founder-reported figures.
+
+Technologies: Manifest V3, WebSockets, PostgreSQL, Nginx, Cloudflare
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/akstreamers.html)
+- [Visit platform](https://akstreamers.net)
+
+### Multiplayer quiz platform
+
+Real-time systems · Backend & dashboard developer
+
+Synchronized game sessions.
+
+Built a Socket.IO server and host dashboard for live quizzes. Players submit votes while the host controls the timer and locks each answer.
+
+The server settles each round and broadcasts the updated session state so participants see the same outcome.
+
+Technologies: Socket.IO, Node.js, Session state
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/multiplayer-quiz-platform.html)
+
+### AdrenalinX
+
+Real-time systems · Bot & dashboard developer
+
+Community operations.
+
+Connected a Discord bot to a browser dashboard for reaction roles, moderation rules, support tickets, and giveaways.
+
+The bot’s commands and events share settings with the dashboard. Additional modules track text and voice activity, leaderboards, and a virtual economy.
+
+Technologies: Discord, Node.js, Event-driven systems
+
+[Case study by Ali Alaoui](https://alialaoui.is-a.dev/projects/adrenalinx.html)
