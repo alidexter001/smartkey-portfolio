@@ -2,6 +2,9 @@
   const loader = document.currentScript;
   const assets = new URL('.', loader.src);
   const site = new URL('../', assets);
+  const avatarUrl = loader.dataset.avatar
+    ? new URL(loader.dataset.avatar, document.baseURI)
+    : new URL('micho.svg', assets);
   const api = loader.dataset.api || '';
   const widget = document.createElement('aside');
   widget.className = 'micho';
@@ -92,7 +95,7 @@
   }
   copyPortfolio.onclick=copyForAI;
   document.querySelector('[data-portfolio-copy]')?.addEventListener('click',copyForAI);
-  const avatar=(img,state)=>{img.src=new URL('micho.svg#'+state,assets).href;};
+  const avatar=(img,state)=>{img.src=avatarUrl.href+'#'+state;};
   avatar(launch.querySelector('img'),'idle');avatar(el('.mc-head img'),'idle');
   avatar(el('.mc-dialog-heading img'),'smile');
   let timer, pollTimer, busy=false, checking=false, revision=0;
