@@ -304,6 +304,10 @@ nav [aria-current],
 .primary:hover .ic {
   transform: translateY(3px) !important;
 }
+.hero-ai { display: flex; flex-wrap: wrap; gap: 0 clamp(12px, 2vw, 24px); margin-top: 10px; }
+.hero-ai a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--peach); font-size: 14px; font-weight: 600; }
+.hero-ai a:hover { color: #fff8ed; text-decoration: underline; text-underline-offset: 4px; }
+.hero-ai .ic { width: 16px; height: 16px; }
 .portrait {
   width: 100%;
   max-width: 465px;
@@ -1077,6 +1081,11 @@ footer {
   .wordmark {
     gap: 9px;
   }
+}
+@media (max-width: 360px) {
+  .cover-grid { padding-top: 24px; }
+  .hero-copy h1 { font-size: 17vw; margin-block: 14px 10px; }
+  .hero-copy .actions { gap: 12px; margin-top: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html {

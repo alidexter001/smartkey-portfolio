@@ -14,6 +14,9 @@
 #happy:target~.face .tongue,#hello:target~.face .tongue{display:inline}
 #wink:target~.face .eye-l .open,#rest:target~.face .open{display:none}
 #wink:target~.face .eye-l .shut,#rest:target~.face .shut{display:inline}
+#smile:target~.face .open{display:none}
+#smile:target~.face .shut{display:inline;stroke:#ead2c2;stroke-width:4}
+#smile:target~.face .tongue{display:inline}
 #idle:target~.face .open{animation:blink 6.7s infinite}
 #thinking:target~.face #eyes{animation:look 2s ease-in-out infinite alternate}
 .dream{display:none}
@@ -25,7 +28,7 @@
 @keyframes look{to{transform:translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){#idle:target~.face .open,#thinking:target~.face #eyes{animation:none}}
 </style>
-<g id="idle"/><g id="wink"/><g id="happy"/><g id="rest"/><g id="hello"/><g id="thinking"/><g id="sleep"/>
+<g id="idle"/><g id="wink"/><g id="happy"/><g id="rest"/><g id="hello"/><g id="thinking"/><g id="sleep"/><g id="smile"/>
 <g class="face">
  <g id="left-ear"><path d="M5 78V17Q5 7 15 7H28Q32 7 36 12L57 34Q61 37 61 45V66Z" fill="url(#coat)" stroke="#44414b" stroke-width="2.5"/><path d="M16 59V18H26V21H29V24H32V27H35V30H38V33H42V36H46V39H50V54Z" fill="url(#ear)" stroke="#322e36" stroke-width="2"/></g>
  <use href="#left-ear" transform="translate(204 0) scale(-1 1)"/>

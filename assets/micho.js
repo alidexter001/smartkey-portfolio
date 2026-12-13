@@ -8,7 +8,14 @@
   widget.setAttribute('aria-label', 'Micho portfolio assistant');
   widget.innerHTML = `<button type="button" class="mc-launch" aria-expanded="false" aria-controls="mc-panel"><img alt=""><span>Ask Micho</span></button>
     <section id="mc-panel" role="dialog" aria-labelledby="mc-title" aria-hidden="true" inert>
-      <div class="mc-head"><img alt=""><div><strong id="mc-title">Micho</strong><small>Ali’s portfolio guide</small></div><button type="button" aria-label="Close chat">×</button></div>
+      <div class="mc-head"><img alt=""><div><strong id="mc-title">Micho</strong><small>Ali’s portfolio guide</small></div>
+        <button type="button" class="mc-tools-toggle" aria-expanded="false" aria-controls="mc-ai-actions"><span>Copy &amp; MCP</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="mc-close" aria-label="Close chat">×</button>
+      </div>
+      <div class="mc-ai-actions" id="mc-ai-actions" role="group" aria-label="Use the portfolio with your AI" hidden>
+        <button type="button" class="mc-copy-portfolio">Copy portfolio for AI</button>
+        <button type="button" class="mc-connect" aria-haspopup="dialog">Connect via MCP</button>
+      </div>
       <p class="mc-availability" role="status" hidden></p>
       <div class="mc-scroll"><div class="mc-log" role="log" aria-live="polite" aria-relevant="additions"></div>
       <div class="mc-status" role="status" hidden><span class="mc-sr">Micho is typing…</span><span class="mc-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
@@ -16,14 +23,10 @@
       <form><label class="mc-sr" for="mc-question">Your portfolio question</label><input autocomplete="off" maxlength="1600" id="mc-question" placeholder="Ask about Ali’s work…" required><button type="submit" aria-label="Send question">↑</button></form>
       <details class="mc-note" id="micho-story"><summary>In memory of Micho</summary><p>Micho was Ali’s tuxedo cat. After he passed away, Ali created this guide in his memory.</p></details>
     </section>
-    <div class="mc-ai-actions" role="group" aria-label="Use the portfolio with your AI">
-      <button type="button" class="mc-copy-portfolio">Copy portfolio for AI</button>
-      <button type="button" class="mc-connect" aria-haspopup="dialog">Connect via MCP</button>
-    </div>
     <span class="mc-copy-status mc-sr" role="status"></span>
     <dialog class="mc-connect-dialog" aria-labelledby="mc-connect-title">
-      <h2 id="mc-connect-title"></h2><p></p>
-      <textarea readonly rows="2" aria-labelledby="mc-connect-title" spellcheck="false"></textarea>
+      <div class="mc-dialog-heading"><img alt="" width="48" height="51"><h2 id="mc-connect-title"></h2></div><p></p>
+      <code class="mc-share-value" tabindex="-1"></code>
       <div><button type="button" class="mc-copy-address">Copy</button>
       <button type="button" class="mc-dismiss">Close</button></div>
     </dialog>`;
@@ -31,40 +34,75 @@
   const el=s=>widget.querySelector(s);
   const launch=el('.mc-launch'), panel=el('#mc-panel'), input=el('input'), log=el('.mc-log');
   const connectDialog=el('.mc-connect-dialog'), copyPortfolio=el('.mc-copy-portfolio');
+  const shareValue=el('.mc-share-value');
+  const toolsToggle=el('.mc-tools-toggle'), actions=el('.mc-ai-actions');
+  function showTools(show) {
+    actions.hidden=!show;
+    toolsToggle.setAttribute('aria-expanded',String(show));
+  }
+  toolsToggle.onclick=()=>showTools(actions.hidden);
+  document.addEventListener('pointerdown',event=>{
+    if(!actions.hidden && !actions.contains(event.target) && !toolsToggle.contains(event.target) && !connectDialog.open)showTools(false);
+  });
   const portfolioPrompt='Read https://alialaoui.is-a.dev/llms-full.txt. Which of Ali’s projects best fits the role I’m hiring for? Ask me about the role if needed, then cite the relevant case studies and certificate verification links.';
-  function showConnection(title, instructions, value) {
+  let returnFocus;
+  function showConnection(title, instructions, value, trigger) {
+    returnFocus=actions.contains(trigger)?toolsToggle:trigger;
     el('#mc-connect-title').textContent=title;
     connectDialog.querySelector('p').textContent=instructions;
-    connectDialog.querySelector('textarea').value=value;
+    shareValue.textContent=value;
     el('.mc-copy-address').textContent='Copy';
+    showTools(false);
     connectDialog.showModal();
   }
-  el('.mc-connect').onclick=()=>showConnection('Connect via MCP',
+  connectDialog.addEventListener('close',()=>returnFocus?.focus({preventScroll:true}));
+  function connectPortfolio(event) {
+    event.preventDefault();
+    showConnection('Connect via MCP',
     'In your AI app, add a remote MCP server. Choose Streamable HTTP, select no authentication, and paste this address.',
-    'https://mchichou.duckdns.org/mcp');
+    'https://mchichou.duckdns.org/mcp',event.currentTarget);
+  }
+  el('.mc-connect').onclick=connectPortfolio;
+  document.querySelector('[data-portfolio-connect]')?.addEventListener('click',connectPortfolio);
   el('.mc-dismiss').onclick=()=>connectDialog.close();
   el('.mc-copy-address').onclick=async()=>{
-    const field=connectDialog.querySelector('textarea');
-    try { await navigator.clipboard.writeText(field.value); el('.mc-copy-address').textContent='Copied'; }
-    catch { field.focus(); field.select(); connectDialog.querySelector('p').textContent='The text is selected. Use your device’s copy command.'; }
+    try { await navigator.clipboard.writeText(shareValue.textContent); el('.mc-copy-address').textContent='Copied'; }
+    catch {
+      shareValue.focus();
+      const range=document.createRange();
+      range.selectNodeContents(shareValue);
+      const selection=window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      connectDialog.querySelector('p').textContent='The text is selected. Use your device’s copy command.';
+    }
   };
-  let feedbackTimer;
-  copyPortfolio.onclick=async()=>{
+  const feedbackTimers=new Map();
+  async function copyForAI(event) {
+    event.preventDefault();
+    const button=event.currentTarget;
+    const label=button.querySelector('span') || button;
     try {
       await navigator.clipboard.writeText(portfolioPrompt);
-      copyPortfolio.textContent='Copied!';
+      label.textContent='Copied!';
       el('.mc-copy-status').textContent='Portfolio link and question copied.';
-      clearTimeout(feedbackTimer);
-      feedbackTimer=setTimeout(()=>{copyPortfolio.textContent='Copy portfolio for AI';el('.mc-copy-status').textContent='';},2200);
-    } catch { showConnection('Copy portfolio for AI','Copy this link and question into your AI chat.',portfolioPrompt); }
-  };
+      clearTimeout(feedbackTimers.get(button));
+      feedbackTimers.set(button,setTimeout(()=>{label.textContent='Copy portfolio for AI';el('.mc-copy-status').textContent='';},2200));
+    } catch { showConnection('Copy portfolio for AI','Copy this link and question into your AI chat.',portfolioPrompt,button); }
+  }
+  copyPortfolio.onclick=copyForAI;
+  document.querySelector('[data-portfolio-copy]')?.addEventListener('click',copyForAI);
   const avatar=(img,state)=>{img.src=new URL('micho.svg#'+state,assets).href;};
   avatar(launch.querySelector('img'),'idle');avatar(el('.mc-head img'),'idle');
+  avatar(el('.mc-dialog-heading img'),'smile');
   let timer, pollTimer, busy=false, checking=false, revision=0;
   let state='checking';
   let greeted=false, expanded=false;
   const welcomeDelayMs=5000;
   let welcomeTimer, welcomePending=true;
+  document.querySelector('.hero-ai')?.addEventListener('focusin',()=>{
+    clearTimeout(welcomeTimer);welcomePending=false;
+  });
   const history=[];
   const questions=[
     'How does AK Streamers know which devices are still online?',
@@ -166,6 +204,7 @@
     welcomePending=false;
     if(value && !expanded && !busy)suggestPair();
     expanded=value;
+    if(!value)showTools(false);
     launch.inert=value;launch.setAttribute('aria-expanded',String(value));
     if(!value && focus)launch.focus({preventScroll:true});
     panel.inert=!value;
@@ -177,7 +216,7 @@
       check();
     }
   }
-  launch.onclick=()=>open(true); el('.mc-head button').onclick=()=>open(false);
+  launch.onclick=()=>open(true); el('.mc-close').onclick=()=>open(false);
   function showMemorial() {
     if(location.hash!=='#micho-story')return;
     open(true,false);
@@ -197,7 +236,11 @@
   });
   launch.onpointerenter=()=>{if(state==='awake')avatar(launch.querySelector('img'),'wink');};
   launch.onpointerleave=()=>{if(state==='awake')avatar(launch.querySelector('img'),'idle');};
-  widget.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded)open(false);});
+  widget.addEventListener('keydown',e=>{
+    if(e.key!=='Escape' || !expanded || connectDialog.open)return;
+    if(actions.hidden)open(false);
+    else {showTools(false);toolsToggle.focus();}
+  });
   function add(role,text,links=[]) {
     const msg=document.createElement('div');msg.className='mc-msg '+role;
     const speaker=document.createElement('b');speaker.textContent=role==='user'?'You':'Micho';
