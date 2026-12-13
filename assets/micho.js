@@ -15,10 +15,49 @@
       <div class="mc-prompts" role="group" aria-label="Suggested questions" hidden><button type="button"></button><button type="button"></button></div></div>
       <form><label class="mc-sr" for="mc-question">Your portfolio question</label><input autocomplete="off" maxlength="1600" id="mc-question" placeholder="Ask about Ali’s work…" required><button type="submit" aria-label="Send question">↑</button></form>
       <details class="mc-note" id="micho-story"><summary>In memory of Micho</summary><p>Micho was Ali’s tuxedo cat. After he passed away, Ali created this guide in his memory.</p></details>
-    </section>`;
+    </section>
+    <div class="mc-ai-actions" role="group" aria-label="Use the portfolio with your AI">
+      <button type="button" class="mc-copy-portfolio">Copy portfolio for AI</button>
+      <button type="button" class="mc-connect" aria-haspopup="dialog">Connect via MCP</button>
+    </div>
+    <span class="mc-copy-status mc-sr" role="status"></span>
+    <dialog class="mc-connect-dialog" aria-labelledby="mc-connect-title">
+      <h2 id="mc-connect-title"></h2><p></p>
+      <textarea readonly rows="2" aria-labelledby="mc-connect-title" spellcheck="false"></textarea>
+      <div><button type="button" class="mc-copy-address">Copy</button>
+      <button type="button" class="mc-dismiss">Close</button></div>
+    </dialog>`;
   document.body.append(widget);
   const el=s=>widget.querySelector(s);
   const launch=el('.mc-launch'), panel=el('#mc-panel'), input=el('input'), log=el('.mc-log');
+  const connectDialog=el('.mc-connect-dialog'), copyPortfolio=el('.mc-copy-portfolio');
+  const portfolioPrompt='Read https://alialaoui.is-a.dev/llms-full.txt. Which of Ali’s projects best fits the role I’m hiring for? Ask me about the role if needed, then cite the relevant case studies and certificate verification links.';
+  function showConnection(title, instructions, value) {
+    el('#mc-connect-title').textContent=title;
+    connectDialog.querySelector('p').textContent=instructions;
+    connectDialog.querySelector('textarea').value=value;
+    el('.mc-copy-address').textContent='Copy';
+    connectDialog.showModal();
+  }
+  el('.mc-connect').onclick=()=>showConnection('Connect via MCP',
+    'In your AI app, add a remote MCP server. Choose Streamable HTTP, select no authentication, and paste this address.',
+    'https://mchichou.duckdns.org/mcp');
+  el('.mc-dismiss').onclick=()=>connectDialog.close();
+  el('.mc-copy-address').onclick=async()=>{
+    const field=connectDialog.querySelector('textarea');
+    try { await navigator.clipboard.writeText(field.value); el('.mc-copy-address').textContent='Copied'; }
+    catch { field.focus(); field.select(); connectDialog.querySelector('p').textContent='The text is selected. Use your device’s copy command.'; }
+  };
+  let feedbackTimer;
+  copyPortfolio.onclick=async()=>{
+    try {
+      await navigator.clipboard.writeText(portfolioPrompt);
+      copyPortfolio.textContent='Copied!';
+      el('.mc-copy-status').textContent='Portfolio link and question copied.';
+      clearTimeout(feedbackTimer);
+      feedbackTimer=setTimeout(()=>{copyPortfolio.textContent='Copy portfolio for AI';el('.mc-copy-status').textContent='';},2200);
+    } catch { showConnection('Copy portfolio for AI','Copy this link and question into your AI chat.',portfolioPrompt); }
+  };
   const avatar=(img,state)=>{img.src=new URL('micho.svg#'+state,assets).href;};
   avatar(launch.querySelector('img'),'idle');avatar(el('.mc-head img'),'idle');
   let timer, pollTimer, busy=false, checking=false, revision=0;

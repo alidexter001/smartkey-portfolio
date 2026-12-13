@@ -4,6 +4,7 @@
 
 ## Profile
 
+- [Public portfolio MCP](https://mchichou.duckdns.org/mcp): Read-only Streamable HTTP endpoint for AI clients. No login or API key.
 - [Full portfolio text](https://alialaoui.is-a.dev/llms-full.txt): Experience, technical skills, documented work and credential verification.
 - [Profile and credentials](https://alialaoui.is-a.dev/index.md): Background, CVs and professional links.
 - [Project directory](https://alialaoui.is-a.dev/work.md): Public case studies by engineering discipline.
