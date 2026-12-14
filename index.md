@@ -1,6 +1,6 @@
 # Ali Alaoui — full-stack software and infrastructure engineer
 
-> I’ve worked on 300+ projects and earned 28 certifications. I build the interfaces people use and the backend services that keep them running.
+> I’ve worked on 300+ projects and earned 32 certifications. I build the interfaces people use and the backend services that keep them running.
 
 I'm based in Morocco and open to remote engineering roles and contracts.
 
@@ -81,7 +81,7 @@ I learn through independent projects, infrastructure labs, and production operat
 
 ## Credentials
 
-28 confirmed certifications. Individual credential records are grouped below by issuer.
+32 confirmed certifications. Individual credential records are grouped below by issuer.
 
 ### The Linux Foundation
 
@@ -102,6 +102,8 @@ I learn through independent projects, infrastructure labs, and production operat
 
 - [Oracle Cloud Infrastructure Certified Architect Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=8C9322F6A59E84BD9819D28893B78FC58330D771A916C4D76B6D0454CF27288C)
 - [Agentic AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=6E3EECB90D65DF2231801331C5543055DFCCBEF01C1B18F20E3E5E529E482CAB)
+- [Oracle Multicloud Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=0BE4FD209B8555E0965E21CBFE61417903207B3186981E04FF876073CA55A950)
+- [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B33D3D333B6AEF3097BD835F7956A5E476E5ABC560E96B5EC96364C86F48A8AC)
 
 ### Anthropic
 
@@ -130,9 +132,17 @@ I learn through independent projects, infrastructure labs, and production operat
 - [A2 English for Developers](https://www.freecodecamp.org/certification/alialaoui/a2-english-for-developers)
 - [B1 English for Developers](https://www.freecodecamp.org/certification/alialaoui/b1-english-for-developers)
 
+### Solace
+
+- [Solace Certified Event Driven Architecture Practitioner](https://badges.solace.com/f02092f9-864e-44e8-9dd5-f7430690596b)
+
+### APIVerve Academy
+
+- [APIVerve Certified Architect: Solutions Architecture](https://apiverve.com/academy/verify?id=APV-KKV4-CKXK-R5X9)
+
 ## CVs and professional profiles
 
 - [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf)
-- [Extended CV · 4 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf)
+- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf)
 - [LinkedIn](https://www.linkedin.com/in/alialaoui001/)
 - [GitHub](https://github.com/alidexter001)
