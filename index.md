@@ -1,6 +1,6 @@
 # Ali Alaoui — full-stack software and infrastructure engineer
 
-> I’ve worked on 300+ projects and earned 32 certifications. I build the interfaces people use and the backend services that keep them running.
+> I’ve worked on 300+ projects and earned 33 certifications. I build the interfaces people use and the backend services that keep them running.
 
 I'm based in Morocco and open to remote engineering roles and contracts.
 
@@ -81,7 +81,7 @@ I learn through independent projects, infrastructure labs, and production operat
 
 ## Credentials
 
-32 confirmed certifications. Individual credential records are grouped below by issuer.
+33 confirmed certifications. Individual credential records are grouped below by issuer.
 
 ### The Linux Foundation
 
@@ -142,7 +142,7 @@ I learn through independent projects, infrastructure labs, and production operat
 
 ## CVs and professional profiles
 
-- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf?v=7a1bd29c6185)
-- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf?v=5c88fab239f5)
+- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf?v=a6b447056574)
+- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf?v=81a3c12ba298)
 - [LinkedIn](https://www.linkedin.com/in/alialaoui001/)
 - [GitHub](https://github.com/alidexter001)
