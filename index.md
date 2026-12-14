@@ -142,7 +142,7 @@ I learn through independent projects, infrastructure labs, and production operat
 
 ## CVs and professional profiles
 
-- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf)
-- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf)
+- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf?v=7a1bd29c6185)
+- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf?v=5c88fab239f5)
 - [LinkedIn](https://www.linkedin.com/in/alialaoui001/)
 - [GitHub](https://github.com/alidexter001)
