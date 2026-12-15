@@ -140,9 +140,14 @@ I learn through independent projects, infrastructure labs, and production operat
 
 - [APIVerve Certified Architect: Solutions Architecture](https://apiverve.com/academy/verify?id=APV-KKV4-CKXK-R5X9)
 
+## Exams and recognition
+
+- Oxford College · [DevOps Engineering exam](https://oxford.edu.eu/badge/az4zvxp4spz956wttimf/) · Passed with 98%. Official certificate not issued. (2026-12-15)
+- Oxford College · [Oxford Stars Examination — Information Technology](https://oxford.edu.eu/stars/c/STAR-VMLRT9U9) · Certificate of Appreciation awarded for outstanding examination performance. (2026-12-15)
+
 ## CVs and professional profiles
 
-- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf?v=a6b447056574)
-- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf?v=81a3c12ba298)
+- [Application CV · 2 pages](https://alialaoui.is-a.dev/assets/application-cv.pdf?v=fd22aac17d5d)
+- [Extended CV · 5 pages](https://alialaoui.is-a.dev/assets/engineering-portfolio.pdf?v=53b9e91c50b6)
 - [LinkedIn](https://www.linkedin.com/in/alialaoui001/)
 - [GitHub](https://github.com/alidexter001)
