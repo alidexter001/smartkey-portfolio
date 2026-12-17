@@ -4,7 +4,7 @@
 
 ## AI & media
 
-- [TWIN AI Studio](https://alialaoui.is-a.dev/projects/twin-ai.md): Multilingual Windows voice and video application. Tools: React, TypeScript, Tauri, Python, FastAPI, NVIDIA inference.
+- [TWIN AI Studio](https://alialaoui.is-a.dev/projects/twin-ai.md): A Windows interview assistant with French and English speech models, a personalized voice and a lip-synced avatar. Tools: React, TypeScript, Tauri, Python, FastAPI, NVIDIA inference.
 - [Shorts Generator](https://alialaoui.is-a.dev/projects/shorts-generator.md): Speech-aligned video editing. Tools: Python, Whisper, MoviePy.
 - [MovieBypass](https://alialaoui.is-a.dev/projects/moviebypass.md): Movie and TV discovery with Watch Together · Retired. Tools: Socket.IO, EJS, Windows desktop, Media delivery.
 

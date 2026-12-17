@@ -800,6 +800,32 @@ footer {
   max-width: 100%;
   height: auto;
 }
+.project-results {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.project-results table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: .95rem;
+}
+.project-results caption {
+  padding-bottom: .7rem;
+  text-align: left;
+  font-weight: 700;
+}
+.project-results th, .project-results td {
+  padding: .65rem .5rem;
+  border-bottom: 1px solid var(--edge);
+  text-align: right;
+}
+.project-results td {
+  white-space: nowrap;
+}
+.project-results th:first-child {
+  text-align: left;
+}
 .project-title {
   text-decoration: underline;
   text-decoration-color: var(--edge);

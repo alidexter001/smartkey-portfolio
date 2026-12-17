@@ -29,7 +29,7 @@
     <meta property="og:image:alt" content="Black-and-white portrait of Ali Alaoui, full-stack software and infrastructure engineer. 300+ projects and 34 certifications." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="favicon.svg" />
-    <link rel="stylesheet" href="styles.css?v=801f1b288473" />
+    <link rel="stylesheet" href="styles.css?v=bf07667e2ae3" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -153,16 +153,27 @@
 <article class="project" id="twin-ai" data-domain="AI &amp; media">
   <div class="card-top"><span class="label">AI &amp; media</span></div>
   <h2><a class="project-title" href="projects/twin-ai.html" target="_blank" rel="noopener" aria-describedby="new-tab-note">TWIN AI Studio</a></h2>
-  <p class="brief">Multilingual Windows voice and video application.</p>
+  <p class="brief">A Windows interview assistant with French and English speech models, a personalized voice and a lip-synced avatar.</p>
   <p class="credit">Founder &amp; lead engineer</p>
   <p class="contribution">I founded TWIN AI Studio and built the Windows app end to end. A person can import their CV and project notes and ask follow-up questions in text or voice.</p>
   <details>
     <summary>Project notes<svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></svg></summary>
     <div class="detail-body">
-<p>The Tauri shell hosts the React interface. A local FastAPI service connects the interface to Python workers that coordinate microphone or headset capture, local transcription, NVIDIA-hosted responses, speech synthesis, and the lip-synced virtual camera. I coordinate worker loading, playback, and the first playable video frames.</p>
+<h3>From a spoken question to a live reply</h3><p>The Windows app captures a question from a microphone or headset and transcribes it locally. A FastAPI service coordinates Python workers and sends the question and relevant project context to NVIDIA-hosted inference. The reply can appear as text, play in the enrolled voice, or drive a lip-synced virtual camera. I built the Tauri and React interface and the workers that coordinate capture, model loading and playback.</p>
+<h3>Training the French and English transcription models</h3><p>I trained TWIN Interview from multilingual Whisper tiny using 684 synthesized interview questions and recorded banking speech from MINDS-14. For TWIN Recorded, I adapted Whisper base and added human readings from FLEURS. I reserved distinct transcripts for evaluation to check whether a model could recognize technical terms in questions it had never seen.</p>
+<p>I tested all four configurations on the same 32 held-out synthetic questions in French and English, with 340 reference words and 35 annotated technical terms. The times below measure one question from feature extraction to final text with the model already loaded on an RTX 4070 Laptop GPU (8 GB).</p>
+<div class="project-results" role="region" aria-label="Transcription on 32 synthetic interview questions" tabindex="0"><table>
+  <caption>Transcription on 32 synthetic interview questions</caption>
+  <thead><tr><th scope="col">Model</th><th scope="col">Word error rate</th><th scope="col">Exact terms</th><th scope="col">Median decode</th><th scope="col">95th percentile</th></tr></thead>
+  <tbody><tr><th scope="row">TWIN Recorded</th><td>12.1%</td><td>29/35</td><td>71.9 ms</td><td>94.6 ms</td></tr><tr><th scope="row">TWIN Interview</th><td>14.4%</td><td>27/35</td><td>49.8 ms</td><td>66.7 ms</td></tr><tr><th scope="row">Whisper base</th><td>18.5%</td><td>18/35</td><td>77.0 ms</td><td>97.7 ms</td></tr><tr><th scope="row">Whisper large-v3 (production)</th><td>1.5%</td><td>32/35</td><td>1,226.5 ms</td><td>1,502.1 ms</td></tr></tbody>
+</table></div>
+<p>TWIN Recorded recovered 11 more technical terms than stock Whisper base with identical decoding settings. Human speech changed the decision: on ten recorded English technical statements, Recorded had a 26.4% word error rate, compared with 4.7% for the large-v3 production decoder. I kept large-v3 for final transcripts where a missed term can change the meaning of the question.</p>
+<h3>Building the voice and measuring what listeners hear</h3><p>I built TWIN Frame Voice on Qwen3-TTS-12Hz-0.6B-Base. Across 24 short English replies per engine, Frame Voice finished in 1.63 seconds at the median, compared with 1.77 seconds for the local Qwen renderer. Both used the same weights, enrolled voice and seeds, and produced identical final audio samples in this test.</p>
+<p>In a separate streaming test the first audio chunk was ready in 284 ms at the median. In the running app, the headset playback clock recorded 953 ms for the opening reply and 525 ms for the follow-up. Measuring playback separately shows how much of the wait a listener actually experiences.</p>
+<h3>Rendering the virtual camera</h3><p>TwinTalk uses MuseTalk 1.5 weights with an inference path I built for the avatar. On the same 720p portrait and audio clip, personalized TensorRT rendered 36.5 frames per second with TwinTalk and 39.2 with MuseTalk, against a 25 fps playback target. In a separate fixed-batch comparison, all 582 raw frames across an English and a French clip matched the reference exactly.</p>
 <p class="tools">React · TypeScript · Tauri · Python · FastAPI · NVIDIA inference</p>
 <img src="assets/twin-conversation.webp" alt="TWIN AI Studio public interface" loading="lazy"><div class="outlinks">
-<a class="inline" href="https://github.com/BYPASS-IDC/TWIN-AI" target="_blank" rel="noopener" aria-describedby="new-tab-note">Source code<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://github.com/BYPASS-IDC/TWIN-AI/blob/main/VALIDATION.md" target="_blank" rel="noopener" aria-describedby="new-tab-note">Validation report<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://twinaistudio.com/media/launch-film.mp4" target="_blank" rel="noopener" aria-describedby="new-tab-note">Demo film<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>    </div>
+<a class="inline" href="https://github.com/BYPASS-IDC/TWIN-AI" target="_blank" rel="noopener" aria-describedby="new-tab-note">Source code<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://alialaoui.is-a.dev/assets/twin-ai-voice-benchmarks-fr.pdf" target="_blank" rel="noopener" aria-describedby="new-tab-note">Model benchmark report (PDF, French)<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://github.com/BYPASS-IDC/TWIN-AI/blob/main/VALIDATION.md" target="_blank" rel="noopener" aria-describedby="new-tab-note">Validation report<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="inline" href="https://twinaistudio.com/media/launch-film.mp4" target="_blank" rel="noopener" aria-describedby="new-tab-note">Demo film<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>    </div>
   </details>
 </article>
 <article class="project" id="automated-database-backup" data-domain="Infrastructure">
@@ -432,7 +443,7 @@
           <div class="footer-links">
             <a
               class=""
-              href="assets/application-cv.pdf?v=b7f948e448ac"
+              href="assets/application-cv.pdf?v=db005c1099cc"
               target="_blank"
               rel="noopener"
               aria-describedby="new-tab-note"
@@ -440,7 +451,7 @@
                 <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg></a
             ><a
               class=""
-              href="assets/engineering-portfolio.pdf?v=00411480118b"
+              href="assets/engineering-portfolio.pdf?v=0289633a27a0"
               target="_blank"
               rel="noopener"
               aria-describedby="new-tab-note"
